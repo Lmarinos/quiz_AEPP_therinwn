@@ -1264,7 +1264,6 @@
 
         details.push(
           `${displayedOrderIndex + 1}. [${isCorrect ? "ΣΩΣΤΟ" : "ΛΑΘΟΣ"}] ${question.question}\n` +
-          `Απάντηση μαθητή: ${selectedText}\n` +
           `Σωστή απάντηση: ${correctText}`
         );
       });
@@ -1298,7 +1297,7 @@
         "Σωστές": String(results.correct),
         "Λανθασμένες": String(results.wrong),
         "Ημερομηνία_Υποβολής": dateText,
-        "Αναλυτικές_Απαντήσεις": results.details.join("\n\n")
+        "Απαντήσεις": results.details.join("\n")
       };
     }
 
