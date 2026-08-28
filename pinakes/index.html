@@ -1444,7 +1444,8 @@
         if (isCorrect) correct += 1;
 
         details.push(
-          `${displayedOrderIndex + 1}. [${isCorrect ? "ΣΩΣΤΟ" : "ΛΑΘΟΣ"}] Σωστή απάντηση: ${correctText}`
+          `${displayedOrderIndex + 1}. [${isCorrect ? "ΣΩΣΤΟ" : "ΛΑΘΟΣ"}] ${question.question}\n` +
+          `Σωστή απάντηση: ${correctText}`
         );
       });
 
@@ -1465,7 +1466,7 @@
       }).format(new Date());
 
       const payload = {
-        "_subject": `Αποτελέσματα Quiz Πληροφορικής – ${state.studentName} (${state.studentClass})`,
+        "_subject": `Αποτελέσματα Quiz Πληροφορικής – ΠΙΝΑΚΕΣ`,
         "_template": "table",
         "_captcha": "false",
         "_url": window.location.href,
